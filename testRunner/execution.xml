@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Parallel Execution Example">
+    <test name="parallel Test" parallel="false" thread-count="3">
+        <classes>
+            <class name="trello.TrelloTest"/>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,12 @@
+{
+  "board_name": "First Board 2",
+  "list_name": "List A",
+  "card_name": "Card 1",
+  "description": "This is a test card.",
+  "checklist_name": "Checklist 1",
+  "checklist_item_name": "Item 1",
+  "updated_checklist_name": "Checklist Updated",
+  "updated_card_name": "Card Updated",
+  "updated_list_name": "List Updated",
+  "updated_board_name": "First Board Updated"
+}
